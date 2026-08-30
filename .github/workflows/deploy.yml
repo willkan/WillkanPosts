@@ -35,7 +35,7 @@ jobs:
 
       - name: Fetch verified 花哪 Android release
         env:
-          HUANA_APK_SHA256: 322c40d5e2802e9f95adc2ab97de745788fedb4e9664cb6ef1e0d8e2a8faa83e
+          HUANA_APK_SHA256: 6ff83e1ce1c9c70757453303ee001de71e536ffccd983b62b4e08f88ad075d9c
         run: |
           curl --fail --location --retry 3 \
             --output .release/huana-1.0.0.apk \

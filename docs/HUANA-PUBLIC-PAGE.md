@@ -21,7 +21,7 @@
 - Android 国内镜像：`/huana/download/huana-1.0.0.apk`
 - Android 原始发布源：GitHub Release `willkan/ho-bookkeeping` 的 `v1.0.0`
 - Android 安装包：仅支持 64 位 ARM（`arm64-v8a`），SHA-256 为
-  `322c40d5e2802e9f95adc2ab97de745788fedb4e9664cb6ef1e0d8e2a8faa83e`
+  `6ff83e1ce1c9c70757453303ee001de71e536ffccd983b62b4e08f88ad075d9c`
 
 App Store 链接使用 App Store Connect 生成的真实 Apple ID `6803532419`。
 
