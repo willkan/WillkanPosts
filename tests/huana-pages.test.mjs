@@ -18,9 +18,9 @@ test("homepage and product page use the official 花哪 name", () => {
 });
 
 test("product page exposes verified iOS and Android destinations", () => {
-  assert.match(product, /https:\/\/apps\.apple\.com\/[^"']+\/id\d+/);
+  assert.match(product, /https:\/\/apps\.apple\.com\/cn\/app\/id6803532419/);
   assert.match(product, /https:\/\/products\.holic\.work\/huana\/download\/huana-1\.0\.0\.apk/);
-  assert.match(product, /https:\/\/github\.com\/willkan\/ho-bookkeeping\/releases\/download\/v1\.0\.0\/huana-1\.0\.0\.apk/);
+  assert.match(product, /https:\/\/github\.com\/willkan\/ho-bookkeeping\/releases\/download\/android-v1\.0\.0-build2\/huana-1\.0\.0-build2\.apk/);
   assert.match(product, /SHA-256/);
   assert.doesNotMatch(product, /PLACEHOLDER|example\.com|ghproxy|mirror\.ghproxy/i);
 });

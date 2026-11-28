@@ -1,6 +1,6 @@
 # 花哪公开发布页合同
 
-状态：Android 已发布；iPhone App Store 上架中
+状态：Android 和 iPhone 均已公开发布
 
 `https://products.holic.work/huana/` 是「花哪」iPhone 与 Android
 版本的正式公开入口。App Store 元数据、GitHub Release 和国内镜像必须从这里形成可核对的单一发布面。
@@ -17,11 +17,11 @@
 - 产品页：`/huana/`
 - 产品支持：`/huana/support/`
 - 产品隐私政策：`/huana/privacy/`
-- App Store：`https://apps.apple.com/app/id6803532419`
+- App Store：`https://apps.apple.com/cn/app/id6803532419`
 - Android 国内镜像：`/huana/download/huana-1.0.0.apk`
-- Android 原始发布源：GitHub Release `willkan/ho-bookkeeping` 的 `v1.0.0`
-- Android 安装包：仅支持 64 位 ARM（`arm64-v8a`），SHA-256 为
-  `6ff83e1ce1c9c70757453303ee001de71e536ffccd983b62b4e08f88ad075d9c`
+- Android 原始发布源：GitHub Release `willkan/ho-bookkeeping` 的 `android-v1.0.0-build2`
+- Android 安装包：1.0.0（构建 2），仅支持 64 位 ARM（`arm64-v8a`），SHA-256 为
+  `97aaa90e050647033396f1dd3753fe1c67c8a8a08c13e63bc4acc0437dff3dc8`
 
 App Store 链接使用 App Store Connect 生成的真实 Apple ID `6803532419`。
 

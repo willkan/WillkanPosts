@@ -35,11 +35,11 @@ jobs:
 
       - name: Fetch verified 花哪 Android release
         env:
-          HUANA_APK_SHA256: 6ff83e1ce1c9c70757453303ee001de71e536ffccd983b62b4e08f88ad075d9c
+          HUANA_APK_SHA256: 97aaa90e050647033396f1dd3753fe1c67c8a8a08c13e63bc4acc0437dff3dc8
         run: |
           curl --fail --location --retry 3 \
             --output .release/huana-1.0.0.apk \
-            https://github.com/willkan/ho-bookkeeping/releases/download/v1.0.0/huana-1.0.0.apk
+            https://github.com/willkan/ho-bookkeeping/releases/download/android-v1.0.0-build2/huana-1.0.0-build2.apk
           printf '%s  %s\n' "$HUANA_APK_SHA256" .release/huana-1.0.0.apk |
             sha256sum --check
 
