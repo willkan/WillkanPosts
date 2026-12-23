@@ -19,9 +19,9 @@
 - 产品隐私政策：`/huana/privacy/`
 - App Store：`https://apps.apple.com/cn/app/id6803532419`
 - Android 国内镜像：`/huana/download/huana-1.0.0.apk`
-- Android 原始发布源：GitHub Release `willkan/ho-bookkeeping` 的 `android-v1.0.0-build2`
-- Android 安装包：1.0.0（构建 2），仅支持 64 位 ARM（`arm64-v8a`），SHA-256 为
-  `97aaa90e050647033396f1dd3753fe1c67c8a8a08c13e63bc4acc0437dff3dc8`
+- Android 原始发布源：GitHub Release `willkan/ho-bookkeeping` 的 `android-v1.0.0-build3`
+- Android 安装包：1.0.0（构建 3），仅支持 64 位 ARM（`arm64-v8a`），SHA-256 为
+  `9a31d951c3511952fc8cc693d8047ef2666f51e7b27314a2e2a39f3f52340d55`
 
 App Store 链接使用 App Store Connect 生成的真实 Apple ID `6803532419`。
 
